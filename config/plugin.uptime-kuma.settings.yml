@@ -1,0 +1,7 @@
+# The Uptime Kuma plugin's settings: core/config/plugin.uptime-kuma.settings.yml, made by `plugins.sh --install
+# uptime-kuma` from this template and never overwritten. The builder reads them each time it makes an app.
+uptime_kuma:
+  # Uptime Kuma asks now and then for a newer release, and shows a notice when there is one. The apps the builder
+  # makes keep it off: no call out of a test workspace, and no notice that changes the pages under a test. "on" keeps
+  # Uptime Kuma's default. (In an app: Settings, About, Show update if available.)
+  check_update: "off"
