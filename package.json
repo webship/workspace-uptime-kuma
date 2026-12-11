@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-uptime-kuma",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uptime Kuma for Webship Workspace: the builder (`cmd-uptime-kuma-project.sh`) in every sites folder, which runs Uptime Kuma, the self-hosted monitoring tool, from its official image pinned by digest (2.5.12, or 1.23.17 with --release) in a container of its own, its data in the project's data/ folder (DDEV by default, or Docker Compose, Podman or Kubernetes with --runtime). Its first run done by the builder through the app's own ways in (SQLite, then the admin from the plugin's users list, never printed), its update check off by default, its SQLite database copied and put back through the core's database hook (VACUUM INTO in the app's container, checked before a restore), the Uptime Kuma step pack wired into the testing setup of such an app, and its AI items in their folders: two agents, a skill, a command and two prompts for building and testing Uptime Kuma apps.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
