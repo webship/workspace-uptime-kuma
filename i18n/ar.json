@@ -1,0 +1,13 @@
+{
+  "--install --add-users` from a sites folder": "--install --add-users` من مجلد مواقع",
+  "-db.db.gz, taken by the app's own SQLite with VACUUM INTO), which a Restore puts back over the archive's copy, after": "-db.db.gz، مأخوذة بواسطة SQLite الخاص بالتطبيق عبر VACUUM INTO)، التي تعيدها الاستعادة فوق نسخة الأرشيف، بعد",
+  "(dev, test, sandboxes, demos): Uptime Kuma 2.5.12 pinned by digest (`--release 1.23.17` for the 1.x line), at https://": "(dev، test، sandboxes، demos): Uptime Kuma 2.5.12 مثبّت بالبصمة (`--release 1.23.17` لخط 1.x)، على https://",
+  "` sets up webship-js with the step pack @webship-js/uptime-kuma-steps on such an app: its steps sign in": "` يجهّز webship-js مع حزمة الخطوات @webship-js/uptime-kuma-steps على تطبيق كهذا: خطواتها تسجّل الدخول",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "| check": "| check",
+  "database (": "قاعدة البيانات (",
+  "official image in a container of its own, with `bash cmd-uptime-kuma-project.sh": "الصورة الرسمية في حاوية خاصة به، بـ `bash cmd-uptime-kuma-project.sh",
+  "project's": "الخاص بالمشروع",
+  "Usage: node uptime-kuma-db.js copy": "الاستخدام: node uptime-kuma-db.js copy",
+  "Uptime Kuma": "Uptime Kuma"
+}
