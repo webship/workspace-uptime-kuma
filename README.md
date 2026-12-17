@@ -2,6 +2,10 @@
 
 # @webship.co/workspace-uptime-kuma
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-uptime-kuma) · [GitHub](https://github.com/webship/workspace-uptime-kuma) · [Issues](https://github.com/webship/workspace-uptime-kuma/issues) · [Releases](https://github.com/webship/workspace-uptime-kuma/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/uptime-kuma) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Uptime Kuma for the [Webship Workspace](https://github.com/webship/workspace) dashboard. It brings:
 
 - a builder that runs Uptime Kuma, the self-hosted monitoring tool, from its official image in a container of its own, and does its first run;
@@ -18,7 +22,7 @@ The workspace is container-based (DDEV by default). An app is a row like any oth
 
 The builder builds on DDEV by default, and with `--runtime` on Docker Compose, Podman or a Kubernetes cluster: see [Runtimes](#runtimes). It needs Webship Workspace 1.0.42 or newer, the core with the database hook (webship/workspace#937), and says so on an older one before it makes anything.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -27,6 +31,8 @@ bash core/scripts/plugins.sh --activate uptime-kuma --with-needs    # plugins.up
 bash core/scripts/plugins.sh --install uptime-kuma                  # the builder, functions, args, AI items, its settings file
 bash core/scripts/plugins.sh --configure uptime-kuma                # its settings: the update check
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require uptime-kuma --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is idempotent.
 `--uninstall` removes what it placed; an AI item you edited stays.
@@ -97,6 +103,16 @@ project are named `uptimekuma` (a bash function takes no dash): `cmd-tools-add-u
 | Accounts | WP-CLI | The app's own first run: its one account, the admin, through the events its setup page sends |
 | Backup and Restore | DDEV's `export-db` and `import-db` | The plugin's database hook: a copy of the live database by the app's own SQLite, checked before it is put back |
 | Testing | The WordPress pack | The Uptime Kuma pack, which reads a monitor's badge, pushes to a push monitor, and waits on the app's socket |
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Uptime Kuma (the build makes them with its own tools).
+
+| User | Role in Uptime Kuma | What they can do |
+| --- | --- | --- |
+| `admin` | single account | Everything |
+
+Roles as Uptime Kuma documents them: https://github.com/louislam/uptime-kuma/issues/128
 
 ## The commands
 
